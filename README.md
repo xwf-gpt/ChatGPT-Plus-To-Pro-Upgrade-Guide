@@ -1,5 +1,7 @@
 # ChatGPT Plus 已经开通，怎么升级 Pro？国内用户操作指南
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 很多用户一开始使用 ChatGPT 时都会先开 Plus。
 
 但随着使用频率增加，特别是开始大量使用 ChatGPT 写代码、处理文件、做项目或者使用 Codex 后，就会考虑一个问题：
@@ -10,7 +12,7 @@
 
 国内 ChatGPT Plus、Pro、Codex 相关方案可以参考：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -83,7 +85,7 @@ ChatGPT 登录账号：
 
 打开：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 进入后查看当前 ChatGPT Pro 相关方案。
 
@@ -218,7 +220,7 @@ Plus 是否需要到期
 
 国内方案可以在爱续费页面查看：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -276,6 +278,6 @@ ChatGPT Plus 升级 Pro，重点不是“能不能买”，而是先确认当前
 
 国内 ChatGPT Plus、Pro、Codex 自助开通及升级入口：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、升级条件、处理时间及售后规则，请以网站实时页面说明为准。
